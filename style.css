@@ -1,0 +1,355 @@
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    padding-top: 76px;
+    background-color: #ffffff;
+    color: #4b5563;
+}
+
+.barra-navegacion {
+    background-color: #ffffff;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+    padding: 15px 0;
+}
+
+.marca-logo {
+    color: #0284c7;
+    font-weight: 700;
+    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.marca-logo:hover {
+    color: #0369a1;
+}
+
+.enlace-menu {
+    color: #4b5563;
+    font-weight: 500;
+    margin-left: 15px;
+    transition: color 0.3s ease;
+}
+
+.enlace-menu:hover {
+    color: #0284c7;
+}
+
+.items-menu .activo {
+    color: #0284c7;
+}
+
+.seccion-hero {
+    min-height: calc(100vh - 76px);
+    padding: 60px 0;
+    background-color: #f8fafc;
+}
+
+.badge-clinica {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.titulo-principal {
+    color: #0f172a;
+}
+
+.texto-resaltado {
+    color: #0284c7;
+}
+
+.descripcion-hero {
+    color: #64748b;
+    font-size: 1.1rem;
+}
+
+.boton-primario {
+    background-color: #0284c7;
+    color: #ffffff;
+    font-weight: 500;
+    padding: 12px 24px;
+    border-radius: 8px;
+    transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.boton-primario:hover {
+    background-color: #0369a1;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3);
+}
+
+.boton-secundario {
+    background-color: transparent;
+    color: #475569;
+    border: 2px solid #cbd5e1;
+    font-weight: 500;
+    padding: 12px 24px;
+    border-radius: 8px;
+    transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.boton-secundario:hover {
+    background-color: #f1f5f9;
+    border-color: #94a3b8;
+    color: #1e293b;
+    transform: translateY(-3px);
+}
+
+.contenedor-imagen-hero {
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.imagen-hero {
+    width: 100%;
+    height: auto;
+    max-height: 480px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.contenedor-imagen-hero:hover .imagen-hero {
+    transform: scale(1.03);
+}
+
+.seccion-nociones {
+    background-color: #ffffff;
+}
+
+.tarjeta-conocimiento {
+    background-color: #f8fafc;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-conocimiento:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.06);
+}
+
+.titulo-tarjeta {
+    color: #1e293b;
+}
+
+.parrafo-tarjeta {
+    color: #64748b;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.etiqueta-html {
+    background-color: #0285c7;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.enlace-html {
+    background-color: #0285c7;
+    color: #ffffff;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.enlace-html:hover {
+    background-color: #0369a1;
+    color: #ffffff;
+}
+
+.etiqueta-flexbox {
+    background-color: #f0fdf4;
+    color: #166534;
+    font-weight: 600;
+}
+
+.enlace-flexbox {
+    background-color: #10b981;
+    color: #ffffff;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.enlace-flexbox:hover {
+    background-color: #059669;
+    color: #ffffff;
+}
+
+.seccion-nosotros {
+    background-color: #f8fafc; 
+}
+
+.tarjeta-nosotros {
+    background-color: #ffffff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-nosotros:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+.icono-verde {
+    color: #0284c7; 
+}
+
+.seccion-galeria {
+    background-color: #f8fafc; 
+}
+
+.tarjeta-presentacion {
+    background-color: #ffffff;
+    border: 1px solid #f1f5f9; 
+}
+
+.icono-contenedor {
+    width: 80px;
+    height: 80px;
+    background-color: #e0e7ff; 
+}
+
+.icono-galeria {
+    color: #0d6efd; 
+}
+
+.boton-slider {
+    background-color: #0d6efd;
+    border: none;
+    padding: 14px;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.boton-slider:hover {
+    background-color: #0b5ed7;
+    transform: translateY(-3px);
+}
+
+.seccion-servicios {
+    background-color: #ffffff;
+}
+
+.seccion-servicios .tarjeta-servicio {
+    border: 1px solid #f8fafc; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.seccion-servicios .tarjeta-servicio:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+.icono-servicio-caja {
+    width: 48px;
+    height: 48px;
+    background-color: #ffffff; 
+}
+
+.icono-servicio {
+    color: #0284c7; 
+}
+
+.boton-servicio {
+    color: #0284c7;
+    background-color: transparent;
+    border: 1px solid #0284c7; 
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.boton-servicio:hover {
+    background-color: #0285c773;
+    color: #0284c7;
+    border-color: #0284c7;
+}
+
+.seccion-contacto {
+    background-color: #f8fafc;
+}
+
+.seccion-contacto .formulario-tarjeta {
+    border: 1px solid #f1f5f9; 
+}
+
+.seccion-contacto .form-etiqueta {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #64748b;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.5rem;
+}
+
+.seccion-contacto .input-group-text,
+.seccion-contacto .form-control {
+    border-color: #e2e8f0;
+    padding: 0.8rem 1rem;
+    color: #475569;
+}
+
+.seccion-contacto .form-control:focus {
+    border-color: #cbd5e1;
+    box-shadow: none;
+}
+
+.seccion-contacto .input-group:focus-within .input-group-text,
+.seccion-contacto .input-group:focus-within .form-control {
+    border-color: #94a3b8;
+}
+
+.seccion-contacto .boton-enviar {
+    background-color: #0284c7;
+    color: #ffffff;
+    font-weight: 600;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.seccion-contacto .boton-enviar:hover {
+    background-color: #0284c7;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 153, 255, 0.3);
+}
+
+.seccion-footer {
+    background-color: #fafafa;
+    border-top: 1px solid #e2e8f0;
+}
+
+.seccion-footer .redes-sociales {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.seccion-footer .icono-social {
+    color: #94a3b8;
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.seccion-footer .icono-social:hover {
+    color: #0ea5e9;
+    transform: translateY(-4px);
+}
+
+.seccion-footer .texto-copyright {
+    color: #64748b;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+.dedicatoria {
+    font-style: italic;
+    color: #0284c7;
+    font-weight: 500;
+    margin-top: 5px;
+    display: inline-block;
+}

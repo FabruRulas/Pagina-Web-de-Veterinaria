@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterinaria - Fabricio Relos Guzman</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top barra-navegacion">
+        <div class="container">
+            <a class="navbar-brand marca-logo" href="#inicio">
+                <i class="fa-solid fa-paw"></i> Fabricio Relos Guzman
+            </a>
+            
+            <button class="navbar-toggler boton-hamburguesa" type="button" data-bs-toggle="collapse" data-bs-target="#menuVeterinaria" aria-controls="menuVeterinaria" aria-expanded="false" aria-label="Alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="menuVeterinaria">
+                <ul class="navbar-nav ms-auto items-menu">
+                    <li class="nav-item">
+                        <a class="nav-link enlace-menu activo" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link enlace-menu" href="#nosotros">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link enlace-menu" href="#servicios">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link enlace-menu" href="#galeria">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link enlace-menu" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="seccion-hero d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center flex-column-reverse flex-lg-row">
+                
+                <div class="col-lg-6 mt-5 mt-lg-0">
+                    <span class="badge badge-clinica mb-3 px-3 py-2 rounded-pill">
+                        <i class="fa-solid fa-shield-dog me-2"></i>Atención Veterinaria Profesional
+                    </span>
+                    <h1 class="display-4 fw-bold titulo-principal mb-4">
+                        El Bienestar de tu mascota es nuestra <span class="texto-resaltado">Prioridad</span>
+                    </h1>
+                    <p class="lead descripcion-hero mb-5">
+                        Ofrecemos un servicio integral para tus compañeros: urgencias médicas 24 horas, peluquería canina y felina, esquemas completos de vacunas y una gestión directa para reservar tus consultas.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <button class="btn btn-lg boton-primario">
+                            <i class="fa-regular fa-calendar-check me-2"></i>Reservar Consulta
+                        </button>
+                        <button class="btn btn-lg boton-secundario">
+                            <i class="fa-solid fa-clock-rotate-left me-2"></i>Urgencias 24/7
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="contenedor-imagen-hero">
+                        <img src="Portada Veterinaria.jpg" 
+                             alt="Atención Veterinaria" 
+                             class="img-fluid imagen-hero rounded-4 shadow">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="nociones" class="seccion-nociones py-5">
+        <div class="container">
+            <div class="row g-4">
+                
+                <div class="col-md-6 d-flex">
+                    <div class="card w-100 border-0 rounded-4 p-4 p-lg-5 tarjeta-conocimiento text-center d-flex flex-column shadow-sm">
+                        <span class="badge mx-auto px-3 py-2 rounded-pill etiqueta-html mb-4">ESTRUCTURA HTML</span>
+                        <h3 class="fw-bold mb-3 titulo-tarjeta">Nociones básicas HTML</h3>
+                        <p class="mb-4 parrafo-tarjeta flex-grow-1">
+                            Base semántica fundamental para estructurar contenido en la web de la clínica. Presiona el botón para abrir la ventana con el ejemplo de listas.
+                        </p>
+                        <button type="button" class="btn btn-lg w-100 mt-auto enlace-html" data-bs-toggle="modal" data-bs-target="#modalListas">
+                            <i class="fa-solid fa-window-restore me-2"></i>Abrir Ejemplo de Listas HTML
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-md-6 d-flex">
+                    <div class="card w-100 border-0 rounded-4 p-4 p-lg-5 tarjeta-conocimiento text-center d-flex flex-column shadow-sm">
+                        <span class="badge mx-auto px-3 py-2 rounded-pill etiqueta-flexbox mb-4">ALINEACIÓN FLEXIBLE</span>
+                        <h3 class="fw-bold mb-3 titulo-tarjeta">Nociones básicas Flexbox</h3>
+                        <p class="mb-4 parrafo-tarjeta flex-grow-1">
+                            Uso de Flexbox nativo para alineaciones complejas y diseño responsivo. Presiona el botón para abrir la ventana de Column y Row.
+                        </p>
+                        <button type="button" class="btn btn-lg w-100 mt-auto enlace-flexbox" data-bs-toggle="modal" data-bs-target="#modalFlexbox">
+                            <i class="fa-solid fa-window-restore me-2"></i>Abrir Ejemplos de Flexbox
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="modalListas" tabindex="-1" aria-labelledby="modalListasLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content border-0 rounded-4 shadow-lg">
+                <div class="modal-header border-bottom-0 p-4">
+                    <h4 class="modal-title fw-bold" id="modalListasLabel">Listas HTML - Veterinaria</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body p-4 pt-0">
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <h5 class="fw-bold mb-3" style="color:#0284c7"><i class="fa-solid fa-list-ol me-2"></i>Lista Ordenada</h5>
+                            <p class="fw-semibold text-secondary mb-2">Pasos para una Consulta:</p>
+                            <ol class="lh-lg">
+                                <li>Registro en recepción.</li>
+                                <li>Toma de signos vitales.</li>
+                                <li>Evaluación médica.</li>
+                                <li>Aplicación del tratamiento.</li>
+                            </ol>
+                        </div>
+                        <div class="col-md-4">
+                            <h5 class="fw-bold mb-3" style="color:#0284c7"><i class="fa-solid fa-list-ul me-2"></i>Lista Desordenada</h5>
+                            <p class="fw-semibold text-secondary mb-2">Servicios Frecuentes:</p>
+                            <ul class="lh-lg">
+                                <li>Vacunación y desparasitación.</li>
+                                <li>Peluquería canina/felina.</li>
+                                <li>Cirugías menores.</li>
+                                <li>Ecografías y análisis.</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-4">
+                            <h5 class="fw-bold mb-3" style="color:#0284c7"><i class="fa-solid fa-book-medical me-2"></i>Lista de Definiciones</h5>
+                            <p class="fw-semibold text-secondary mb-2">Glosario Clínico:</p>
+                            <dl>
+                                <dt class="mt-2" style="color:#0369a1">Zoonosis</dt>
+                                <dd class="text-secondary">Enfermedad que se transmite de animales a humanos.</dd>
+                                <dt class="mt-2" style="color:#0369a1">Vacuna Polivalente</dt>
+                                <dd class="text-secondary">Inmunización contra múltiples virus al mismo tiempo.</dd>
+                            </dl>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalFlexbox" tabindex="-1" aria-labelledby="modalFlexboxLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content border-0 rounded-4 shadow-lg">
+                <div class="modal-header border-bottom-0 p-4">
+                    <h4 class="modal-title fw-bold" id="modalFlexboxLabel">Alineación Flexbox - Veterinaria</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body p-4 pt-0">
+                    <div class="row g-4">
+                        <div class="col-md-6 border-end">
+                            <h5 class="fw-bold text-center mb-3" style="color:#0284c7">flex-direction: column</h5>
+                            <p class="text-center text-secondary mb-4">Horarios</p>
+                            <div class="d-flex flex-column gap-2 align-items-center">
+                                <div class="bg-light text-center p-2 w-75 rounded-3 border">
+                                    <h6 class="fw-bold mb-0">Lunes a Viernes</h6>
+                                    <small>08:00 AM - 20:00 PM</small>
+                                </div>
+                                <div class="bg-light text-center p-2 w-75 rounded-3 border">
+                                    <h6 class="fw-bold mb-0">Sábados</h6>
+                                    <small>09:00 AM - 14:00 PM</small>
+                                </div>
+                                <div class="bg-danger text-white text-center p-2 w-75 rounded-3">
+                                    <h6 class="fw-bold mb-0">Urgencias 24/7</h6>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <h5 class="fw-bold text-center mb-3" style="color:#0284c7">flex-direction: row</h5>
+                            <p class="text-center text-secondary mb-4">Especies</p>
+                            <div class="d-flex flex-row justify-content-center flex-wrap gap-3 mt-4">
+                                <div class="bg-light d-flex flex-column align-items-center p-3 rounded-3 border" style="width: 120px; height: 100px;">
+                                    <i class="fa-solid fa-dog fs-2" style="color:#0284c7"></i>
+                                    <span class="mt-1 small fw-semibold">Caninos</span>
+                                </div>
+                                <div class="bg-light d-flex flex-column align-items-center p-3 rounded-3 border" style="width: 120px; height: 100px;">
+                                    <i class="fa-solid fa-cat fs-2" style="color:#0284c7"></i>
+                                    <span class="mt-1 small fw-semibold">Felinos</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="nosotros" class="seccion-nosotros py-5 bg-light">
+        <div class="container py-4">
+            
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold titulo-principal">Sobre Nosotros</h2>
+                <p class="text-secondary">Conoce nuestro propósito y compromiso con tu mascota</p>
+            </div>
+
+            <div class="row g-4">
+                
+                <div class="col-12 col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100 border-0 rounded-4 p-4 p-lg-5 text-center tarjeta-nosotros shadow-sm">
+                        <div class="mb-4">
+                            <i class="fa-solid fa-rocket fs-1 icono-verde"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3 titulo-tarjeta">Misión</h4>
+                        <p class="parrafo-tarjeta mb-0 flex-grow-1">
+                            Brindar atención médica veterinaria integral y compasiva, garantizando la salud y el bienestar de las mascotas a través de diagnósticos precisos y tratamientos de alta calidad.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100 border-0 rounded-4 p-4 p-lg-5 text-center tarjeta-nosotros shadow-sm">
+                        <div class="mb-4">
+                            <i class="fa-solid fa-eye fs-1 icono-verde"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3 titulo-tarjeta">Visión</h4>
+                        <p class="parrafo-tarjeta mb-0 flex-grow-1">
+                            Ser la clínica veterinaria de referencia en Potosí, destacando por nuestra innovación, excelencia médica y el profundo amor y respeto que tenemos por el cuidado animal.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card h-100 border-0 rounded-4 p-4 p-lg-5 text-center tarjeta-nosotros shadow-sm">
+                        <div class="mb-4">
+                            <i class="fa-solid fa-bullseye fs-1 icono-verde"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3 titulo-tarjeta">Objetivos</h4>
+                        <p class="parrafo-tarjeta mb-0 flex-grow-1">
+                            Mejorar continuamente nuestros estándares de calidad médica, ofrecer atención de emergencias 24/7 y educar a la comunidad sobre la tenencia responsable.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="seccion-galeria py-5">
+        <div class="container d-flex justify-content-center align-items-center" style="min-height: 50vh;">
+            <div class="col-12 col-md-8 col-lg-6" data-aos="zoom-in" data-aos-duration="800">
+                <div class="card border-0 rounded-4 p-5 text-center shadow-lg tarjeta-presentacion">
+                    
+                    <div class="icono-contenedor mx-auto mb-4 d-flex align-items-center justify-content-center rounded-circle">
+                        <i class="fa-solid fa-images fs-1 icono-galeria"></i>
+                    </div>
+                    
+                    <h3 class="fw-bold mb-3 titulo-tarjeta">Explora nuestro Catálogo</h3>
+                    <p class="parrafo-tarjeta mb-4">
+                        Presiona el botón de abajo para navegar al portafolio multimedia interactivo en pantalla completa, donde podrás ver a nuestros pacientes e instalaciones.
+                    </p>
+                    
+                    <a href="slider.html" target="_blank" class="btn btn-primary btn-lg boton-slider w-100">
+                        <i class="fa-solid fa-arrow-up-right-from-square me-2"></i> Abrir Slider Interactivo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="seccion-servicios py-5">
+        <div class="container py-4">
+            
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold titulo-principal">Nuestros Servicios</h2>
+                <p class="text-secondary">Atención especializada para el cuidado integral de tu mascota</p>
+            </div>
+
+            <div class="row g-4">
+                
+                <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100 border-0 rounded-4 p-4 shadow-sm tarjeta-servicio d-flex flex-column">
+                        <div class="icono-servicio-caja d-flex align-items-center justify-content-center rounded-3 mb-3">
+                            <i class="fa-solid fa-stethoscope fs-4 icono-servicio"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Consulta General y Especializada</h5>
+                        <p class="text-secondary mb-4 flex-grow-1">
+                            Evaluación médica completa para detectar y prevenir enfermedades a tiempo, asegurando la salud óptima de tu compañero.
+                        </p>
+                        <a href="#" class="btn w-100 boton-servicio mt-auto">VER DETALLES</a>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100 border-0 rounded-4 p-4 shadow-sm tarjeta-servicio d-flex flex-column">
+                        <div class="icono-servicio-caja d-flex align-items-center justify-content-center rounded-3 mb-3">
+                            <i class="fa-solid fa-shield-dog fs-4 icono-servicio"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Vacunación y Desparasitación</h5>
+                        <p class="text-secondary mb-4 flex-grow-1">
+                            Esquemas de inmunización completos y protocolos de desparasitación interna y externa para protegerlos todo el año.
+                        </p>
+                        <a href="#" class="btn w-100 boton-servicio mt-auto">VER DETALLES</a>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card h-100 border-0 rounded-4 p-4 shadow-sm tarjeta-servicio d-flex flex-column">
+                        <div class="icono-servicio-caja d-flex align-items-center justify-content-center rounded-3 mb-3">
+                            <i class="fa-solid fa-truck-medical fs-4 icono-servicio"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Emergencias 24/7</h5>
+                        <p class="text-secondary mb-4 flex-grow-1">
+                            Atención inmediata para casos críticos. Contamos con quirófano equipado y personal de guardia dispuesto a actuar rápido.
+                        </p>
+                        <a href="#" class="btn w-100 boton-servicio mt-auto">VER DETALLES</a>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card h-100 border-0 rounded-4 p-4 shadow-sm tarjeta-servicio d-flex flex-column">
+                        <div class="icono-servicio-caja d-flex align-items-center justify-content-center rounded-3 mb-3">
+                            <i class="fa-solid fa-scissors fs-4 icono-servicio"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Peluquería y Spa Spa</h5>
+                        <p class="text-secondary mb-4 flex-grow-1">
+                            Baños medicados, cortes de raza, limpieza de oídos y corte de uñas para que tu mascota luzca sana y radiante.
+                        </p>
+                        <a href="#" class="btn w-100 boton-servicio mt-auto">VER DETALLES</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="seccion-contacto d-flex align-items-center min-vh-100 py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-10 col-xl-8">
+                    
+                    <div class="card border-0 shadow-sm rounded-4 p-4 p-md-5 bg-white formulario-tarjeta">
+                        
+                        <div class="text-center mb-4">
+                            <h3 class="fw-bold text-dark mb-1">Formulario de Registro y Mensajes</h3>
+                            <p class="text-secondary small">Estructurado bajo sistema de rejilla.</p>
+                            <hr class="mt-4 mb-4 text-muted" style="opacity: 0.1;">
+                        </div>
+
+                        <form action="#" method="POST">
+                            <div class="row g-4">
+                                
+                                <div class="col-md-6">
+                                    <label for="nombre" class="form-label form-etiqueta">NOMBRE COMPLETO</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text bg-white text-muted border-end-0 rounded-start-3">
+                                            <i class="fa-regular fa-user"></i>
+                                        </span>
+                                        <input type="text" class="form-control border-start-0 rounded-end-3 ps-0" id="nombre" placeholder="Ej. Fabricio Sebastian Relos Guzman" required>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="correo" class="form-label form-etiqueta">CORREO ELECTRÓNICO</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text bg-white text-muted border-end-0 rounded-start-3">
+                                            <i class="fa-regular fa-envelope"></i>
+                                        </span>
+                                        <input type="email" class="form-control border-start-0 rounded-end-3 ps-0" id="correo" placeholder="correo@ejemplo.com" required>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="telefono" class="form-label form-etiqueta">TELÉFONO O CELULAR</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text bg-white text-muted border-end-0 rounded-start-3">
+                                            <i class="fa-solid fa-phone"></i>
+                                        </span>
+                                        <input type="tel" class="form-control border-start-0 rounded-end-3 ps-0" id="telefono" placeholder="+591 71816932" required>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="asunto" class="form-label form-etiqueta">ASUNTO DE CONSULTA</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text bg-white text-muted border-end-0 rounded-start-3">
+                                            <i class="fa-solid fa-tag"></i>
+                                        </span>
+                                        <input type="text" class="form-control border-start-0 rounded-end-3 ps-0" id="asunto" placeholder="Tipo de Solicitud o Cotización" required>
+                                    </div>
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="mensaje" class="form-label form-etiqueta">MENSAJE O DETALLE DEL REQUERIMIENTO</label>
+                                    <textarea class="form-control rounded-3 p-3" id="mensaje" rows="4" placeholder="Escribe los requerimientos detallados para tu proyecto..." required></textarea>
+                                </div>
+
+                                <div class="col-12 text-end mt-4">
+                                    <button type="submit" class="btn boton-enviar px-4 py-2 rounded-3">
+                                        <i class="fa-solid fa-paper-plane me-2"></i> Enviar Mensaje Seguro
+                                    </button>
+                                </div>
+
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="seccion-footer py-5">
+        <div class="container text-center">
+            
+            <div class="redes-sociales mb-4">
+                <a href="#" class="icono-social" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="#" class="icono-social" aria-label="Twitter">
+                    <i class="fa-brands fa-twitter"></i>
+                </a>
+                <a href="#" class="icono-social" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="#" class="icono-social" aria-label="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a href="#" class="icono-social" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+            </div>
+            
+            <p class="texto-copyright mb-0">
+                © 2026 Fabricio Relos • Evaluación de Interfaces Web. Todos los derechos reservados.
+            </p>
+            <span class="dedicatoria">En memoria de Doki y Blanca</span>
+            
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
